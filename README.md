@@ -71,3 +71,4 @@ Behaviors compiled against the 14.x SDK need a rebuild with the 15.x headers. So
 Construct Classic is a product of Scirra Ltd. Construct, Construct Classic, and the Scirra name are trademarks of Scirra Ltd. Windows is a trademark of Microsoft Corporation. Release dates and version numbers listed here refer to the Construct Classic 15.x line for Windows 10 and Windows 11.
 
 <!-- m:b8874f34e4 -->
+
